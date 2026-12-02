@@ -26,9 +26,5 @@
   "applibs": {
     "repository": "PyDevices/apps",
     "ref": "v0.1.2.dev6"
-  },
-  "iconkit": {
-    "repository": "PyDevices/omnipython",
-    "ref": "iconkit-v0.1.0.dev1"
   }
 }
