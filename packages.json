@@ -494,19 +494,6 @@
       "repository_url": "https://github.com/PyDevices/apps",
       "release_url": "https://github.com/PyDevices/apps/releases/tag/v0.1.2.dev6",
       "install": "mip.install(\"touchkit\", index=\"https://PyDevices.github.io/mip\")"
-    },
-    {
-      "name": "iconkit",
-      "version": "0.1.0.dev1",
-      "description": "Material Design icons as flash-resident alpha masks, drawn in LVGL or pygraphics",
-      "license": "MIT",
-      "path": "micropython/iconkit",
-      "profile": "iconkit",
-      "repository": "PyDevices/omnipython",
-      "ref": "iconkit-v0.1.0.dev1",
-      "repository_url": "https://github.com/PyDevices/omnipython",
-      "release_url": "https://github.com/PyDevices/omnipython/releases/tag/iconkit-v0.1.0.dev1",
-      "install": "mip.install(\"iconkit\", index=\"https://PyDevices.github.io/mip\")"
     }
   ]
 }
